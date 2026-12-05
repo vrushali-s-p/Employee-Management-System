@@ -56,3 +56,29 @@ def search_employee(employee_id):
 
 
 search_employee(102)
+
+
+# Employee Salary Update Feature
+
+def update_employee_salary(employee_id, new_salary):
+
+    for employee in employees:
+
+        if employee["id"] == employee_id:
+
+            employee["salary"] = new_salary
+
+            print("Salary updated successfully!")
+            print("Employee Name:", employee["name"])
+            print("New Salary:", employee["salary"])
+
+            return
+
+    print("Employee Not Found!")
+
+
+# Test salary update
+update_employee_salary(102, 6000)
+
+# Display updated employee details
+display_employees()
