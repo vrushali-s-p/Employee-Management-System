@@ -1,5 +1,5 @@
 # Employee Management System
-# Version 2
+# Version 3
 
 employees = [
     {
@@ -22,7 +22,19 @@ employees = [
     }
 ]
 
-print("Employee Management System - V2")
 
-for employee in employees:
-    print(employee)
+def display_employees():
+
+    print("Employee Management System - V3")
+
+    for employee in employees:
+
+        print("--------------------")
+
+        print("ID:", employee["id"])
+        print("Name:", employee["name"])
+        print("Department:", employee["department"])
+        print("Salary:", employee["salary"])
+
+
+display_employees()
