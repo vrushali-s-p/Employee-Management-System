@@ -82,3 +82,28 @@ update_employee_salary(102, 6000)
 
 # Display updated employee details
 display_employees()
+
+
+# Employee Deletion Feature
+
+def delete_employee(employee_id):
+
+    for employee in employees:
+
+        if employee["id"] == employee_id:
+
+            employees.remove(employee)
+
+            print("Employee deleted successfully!")
+            print("Deleted Employee:", employee["name"])
+
+            return
+
+    print("Employee Not Found!")
+
+
+# Test employee deletion
+delete_employee(103)
+
+# Display remaining employees
+display_employees()
