@@ -38,3 +38,21 @@ def display_employees():
 
 
 display_employees()
+# Employee Search Feature
+
+def search_employee(employee_id):
+
+    for employee in employees:
+
+        if employee["id"] == employee_id:
+
+            print("Employee Found!")
+            print("Name:", employee["name"])
+            print("Department:", employee["department"])
+
+            return
+
+    print("Employee Not Found")
+
+
+search_employee(102)
