@@ -1,15 +1,18 @@
 # Employee Management System
 
-## Project Description
-A simple application to manage company employees.
+A Python-based Employee Management System created to practise Git and GitHub.
 
 ## Features
-- Add employees
-- View employees
-- Update employees
+- Display employees
+- Search employees
+- Update employee salaries
 - Delete employees
 
-## Technology
+## Technologies
 - Python
 - Git
 - GitHub
+
+## Project Purpose
+This project demonstrates version control, branching, merging,
+remote repositories and team collaboration.
