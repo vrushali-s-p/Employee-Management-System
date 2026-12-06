@@ -130,4 +130,4 @@ def add_employee(employee_id, name, department, salary):
 add_employee(104, "Sneha", "IT", 6500)
 
 display_employees()
-print("Employee Management System - Developer 1")
+print("Employee Management System - Developer 2")
