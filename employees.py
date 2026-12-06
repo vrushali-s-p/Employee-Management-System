@@ -107,3 +107,26 @@ delete_employee(103)
 
 # Display remaining employees
 display_employees()
+
+def add_employee(employee_id, name, department, salary):
+    for employee in employees:
+        if employee["id"] == employee_id:
+            print("Employee ID already exists!")
+            return
+
+    new_employee = {
+        "id": employee_id,
+        "name": name,
+        "department": department,
+        "salary": salary
+    }
+
+    employees.append(new_employee)
+
+    print("Employee added successfully!")
+    print("Name:", name)
+
+
+add_employee(104, "Sneha", "IT", 6500)
+
+display_employees()
